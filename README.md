@@ -1,6 +1,6 @@
 # lixing-skills
 
-> 数字生活流民的 Agent Skill 工具箱 —— **人类只定逻辑与边界，脏活交给 Agent。**
+> 立行的公开分享 Skill —— **人类只定逻辑与边界，脏活交给 Agent。**
 
 本仓库按使用场景分类存放我自己在日常写作、研究与工程实践里跑通的 Agent Skills。每个 Skill 自成独立目录，遵循 [Agent Skills / OpenSkills](https://github.com/iflytek/skillhub) 规范（包含 `SKILL.md`、`version`、`updated`、`LICENSE.txt`、`NOTICE.md` 与开箱即用的参考脚本），兼容 Claude Code、Codex、Antigravity、Pi、OpenClaw 与 SkillHub 等客户端。
 
