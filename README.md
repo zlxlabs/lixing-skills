@@ -18,6 +18,14 @@
 
 - 陆续整理补充中（见 [`skills/coding/README.md`](skills/coding/README.md)）。
 
+### 客户端 Hooks · `hooks/<agent>/`
+
+按 Agent 客户端（`agy`、`claude-code`、`codex` 等）隔离存放轻量级生命周期 Hook，直接把对应目录链接丢给你的 Agent 即可自动配置：
+
+| 客户端 | Hook | 简介 | 更新日期 | 路径 |
+|---|---|---|---|---|
+| **agy** | **first-plan-reminder** | 解决 agy CLI 收到新任务后闷头调工具不先汇报的问题：在人工新消息的第一轮调用前动态注入「开工先声」短提醒，按序号去重 | `2026-12-25` | [`hooks/agy/first-plan-reminder/`](hooks/agy/first-plan-reminder/README.md) |
+
 ---
 
 ## 安装给你的 Agent
@@ -64,6 +72,9 @@ lixing-skills/
 ├── README.md
 ├── LICENSE
 ├── docs/assets/
+├── hooks/                         # 按客户端隔离的生命周期 Hooks（agy / claude-code / codex ...）
+│   └── agy/
+│       └── first-plan-reminder/
 └── skills/
     ├── general/                   # 通用研究、阅读、办公自动化 Skills
     │   └── scanned-pdf-to-book/
